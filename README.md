@@ -1,13 +1,13 @@
-# 📊 Sales Analysis Dashboard (Power BI)
+#  Sales Analysis Dashboard (Power BI)
 
-## 📌 Project Overview
+##  Project Overview
 
 This project is a **Sales Analysis Dashboard** built using **Power BI** to analyze retail business performance.
 The dashboard helps management understand **sales trends, regional performance, product insights, and salesperson contributions**.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Analyze overall sales performance
 * Identify top-performing products and regions
@@ -17,7 +17,7 @@ The dashboard helps management understand **sales trends, regional performance, 
 
 ---
 
-## 🗂️ Dataset Information
+##  Dataset Information
 
 The dataset includes the following fields:
 
@@ -34,7 +34,7 @@ The dataset includes the following fields:
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 ### 🔹 KPI Cards
 
@@ -44,12 +44,12 @@ The dataset includes the following fields:
 
 ### 🔹 Visualizations
 
-* 📈 Sales Trend Over Time (Line Chart)
-* 📊 Sales by Region (Column Chart)
-* 📊 Top Selling Products (Bar Chart)
-* 🥧 Sales by Category (Pie/Donut Chart)
-* 📊 Salesperson Performance (Column Chart)
-* 🔵 Sales vs Profit (Scatter Chart)
+*  Sales Trend Over Time (Line Chart)
+*  Sales by Region (Column Chart)
+*  Top Selling Products (Bar Chart)
+*  Sales by Category (Pie/Donut Chart)
+*  Salesperson Performance (Column Chart)
+*  Sales vs Profit (Scatter Chart)
 
 ### 🔹 Filters (Slicers)
 
@@ -60,14 +60,14 @@ The dataset includes the following fields:
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 * Power BI Desktop
 * Microsoft Excel
 
 ---
 
-## 🚀 Key Insights
+##  Key Insights
 
 * Identified highest sales region and top products
 * Compared profit vs sales relationship
